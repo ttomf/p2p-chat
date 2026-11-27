@@ -5,6 +5,9 @@ Messages are sent directly between peers using WebRTC.
 
 Try it here: [chat.ttomf.cc](https://chat.ttomf.cc).
 
+> [!WARNING]
+> Trystero needs to reach STUN server to initialize connection. If your firewall blocks it, it will fail with `peer-connect-failed` error.
+
 ## How it works
 
 The page is built using HTML, CSS and JavaScript.
